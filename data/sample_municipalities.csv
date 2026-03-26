@@ -1,0 +1,101 @@
+codigo_ine,comunidad,provincia,comarca,municipio,slug,poblacion,poblacion_ine_anyo,altitud_m,lat,lon,tipo,costa,montana
+15001,galicia,A Coruña,Betanzos,Abegondo,abegondo,5631,2025,,43.22,-8.29,villa,false,false
+15002,galicia,A Coruña,Santiago,Ames,ames,33276,2025,,42.88,-8.64,villa,false,false
+02001,castilla-la-mancha,Albacete,La Manchuela,Abengibre,abengibre,753,2025,637,39.2111,-1.5394,pueblo,false,false
+02002,castilla-la-mancha,Albacete,La Manchuela,Alatoz,alatoz,504,2025,860,39.0944,-1.3506,aldea,false,true
+03001,comunidad-valenciana,Alicante,Marina Alta,Adsubia,adsubia,622,,102,38.8478,-0.1536,pueblo,false,true
+03002,comunidad-valenciana,Alicante,Alacantí,Agost,agost,5225,2025,376,38.4389,-0.6389,villa,false,false
+04001,andalucia,Almería,Filabres-Tabernas,Abla,abla,1268,2025,861,37.1419,-2.7792,pueblo,false,true
+04002,andalucia,Almería,Filabres-Tabernas,Abrucena,abrucena,1241,2025,978,37.1333,-2.7967,pueblo,false,true
+01001,pais-vasco,Araba/Álava,Cuadrilla de Salvatierra,Dulantzi (Alegría de Álava),dulantzi,2955,,567,42.84417,-2.51194,pueblo,false,true
+01002,pais-vasco,Araba/Álava,Cuadrilla de Ayala,Amurrio,amurrio,10364,2025,219,43.05251,-3.00090,villa,false,false
+33001,asturias,Asturias,Occidente,Allande,allande,1506,2025,524,43.27,-6.61,villa,false,true
+33002,asturias,Asturias,Caudal,Aller,aller,10011,2025,480,43.17,-5.76,villa,false,true
+06001,extremadura,Badajoz,Vegas Altas,Acedera,acedera,815,2025,314,39.0767,-5.5722,pueblo,false,false
+06002,extremadura,Badajoz,Tierra de Barros,Aceuchal,aceuchal,5307,2025,303,38.6467,-6.5325,villa,false,false
+08001,cataluna,Barcelona,Baix Llobregat,Abrera,abrera,13227,2025,105,41.5165,1.9014,villa,false,false
+08002,cataluna,Barcelona,Bages,Aguilar de Segarra,aguilar-de-segarra,292,2025,480,41.7394,1.6311,aldea,false,false
+48001,pais-vasco,Bizkaia,Duranguesado,Abadiño (Abadiano),abadino,7768,2025,144,43.15250,-2.60750,villa,false,false
+48002,pais-vasco,Bizkaia,Gran Bilbao,Abanto (Abanto y Ciérvana),abanto,9379,,128,43.31472,-3.07194,villa,false,false
+09018,castilla-leon,Burgos,Ribera del Duero,Aranda de Duero,aranda-de-duero,33956,2025,798,41.6704,-3.6892,villa,false,false
+09023,castilla-leon,Burgos,Alfoz de Burgos,Arcos de la Llana,arcos-de-la-llana,1840,,849,42.2667,-3.7500,pueblo,false,true
+39001,cantabria,Cantabria,Costa Occidental,Alfoz de Lloredo,alfoz-de-lloredo,2500,2025,100,43.38,-4.19,pueblo,true,false
+39002,cantabria,Cantabria,Asón-Agüera,Ampuero,ampuero,4518,2025,50,43.32,-3.40,villa,false,true
+12003,comunidad-valenciana,Castellón,Alt Maestrat,Albocàsser,albocasser,1370,2025,538,40.3572,0.0239,pueblo,false,true
+12004,comunidad-valenciana,Castellón,Baix Maestrat,Alcalà de Xivert,alcala-de-xivert,7349,2025,155,40.3025,0.2258,villa,true,false
+13002,castilla-la-mancha,Ciudad Real,Valle de Alcudia,Agudo,agudo,1605,2025,600,39.0886,-4.8736,pueblo,false,false
+13003,castilla-la-mancha,Ciudad Real,Valle de Alcudia,Alamillo,alamillo,450,2025,449,38.6783,-4.7903,aldea,false,false
+16002,castilla-la-mancha,Cuenca,La Mancha,El Acebrón,el-acebron,234,2025,759,39.9012,-2.9876,aldea,false,false
+16003,castilla-la-mancha,Cuenca,Manchuela,Alarcón,alarcon,173,2025,831,39.5469,-2.0812,aldea,false,true
+10002,extremadura,Cáceres,Trujillo,Abertura,abertura,362,2025,360,39.2447,-5.8136,aldea,false,false
+10003,extremadura,Cáceres,Sierra de Gata,Acebo,acebo,567,2025,574,40.2042,-6.7167,pueblo,false,true
+11002,andalucia,Cádiz,Sierra de Cádiz,Alcalá del Valle,alcala-del-valle,4864,2025,628,36.9045,-5.1728,pueblo,false,true
+11003,andalucia,Cádiz,Sierra de Cádiz,Algar,algar,1452,2025,212,36.6567,-5.6564,pueblo,false,true
+14002,andalucia,Córdoba,Campiña Sur,Aguilar de la Frontera,aguilar-de-la-frontera,13130,2025,280,37.5189,-4.6557,villa,false,false
+14003,andalucia,Córdoba,Los Pedroches,Alcaracejos,alcaracejos,1512,2025,602,38.3892,-4.9726,pueblo,false,true
+20001,pais-vasco,Gipuzkoa,Tolosaldea,Abaltzisketa (Abalcisqueta),abaltzisketa,321,2025,370,43.04784,-2.10522,pueblo,false,true
+20002,pais-vasco,Gipuzkoa,Tolosaldea,Aduna,aduna,500,2025,,43.20382,-2.05010,pueblo,false,true
+17002,cataluna,Girona,Gironès,Aiguaviva,aiguaviva,804,2025,169,41.9383,2.7967,pueblo,false,false
+17003,cataluna,Girona,Alt Empordà,Albanyà,albanya,157,2025,239,42.3000,2.7167,aldea,false,true
+18002,andalucia,Granada,Los Montes,Alamedilla,alamedilla,518,2025,862,37.5819,-3.2444,pueblo,false,true
+18003,andalucia,Granada,Vega de Granada,Albolote,albolote,19768,2025,655,37.2300,-3.6572,villa,false,false
+19002,castilla-la-mancha,Guadalajara,Señorío de Molina,Ablanque,ablanque,70,2025,1061,40.9025,-2.2311,aldea,false,true
+19003,castilla-la-mancha,Guadalajara,Señorío de Molina,Adobes,adobes,28,2025,1384,40.7889,-1.6861,aldea,false,true
+21002,andalucia,Huelva,Metropolitana,Aljaraque,aljaraque,22737,2025,35,37.2692,-7.0236,villa,false,false
+21003,andalucia,Huelva,Andévalo,El Almendro,el-almendro,862,2025,229,37.5067,-7.2703,pueblo,false,false
+22002,aragon,Huesca,Sobrarbe,Abizanda,abizanda,162,2025,636,42.2439,0.1986,aldea,false,true
+22004,aragon,Huesca,Hoya de Huesca / Plana de Huesca,Agüero,aguero,142,2025,696,42.3564,-0.7931,aldea,false,true
+07001,baleares,Illes Balears,Raiguer,Alaró,alaro,6121,2025,252,39.7064,2.7903,villa,false,true
+07002,baleares,Illes Balears,Menorca,Alaior,alaior,10217,2025,130,39.9303,4.1406,villa,true,false
+23002,andalucia,Jaén,Sierra Sur,Alcalá la Real,alcala-la-real,21496,2025,926,37.4614,-3.9228,villa,false,true
+23003,andalucia,Jaén,Sierra Sur,Alcaudete,alcaudete,10129,2025,662,37.5878,-4.0847,villa,false,false
+26001,la-rioja,La Rioja,Haro,Ábalos,abalos,256,2025,589,42.5719,-2.7103,aldea,false,false
+26002,la-rioja,La Rioja,Logroño,Agoncillo,agoncillo,1464,2025,346,42.4461,-2.2917,pueblo,false,false
+35001,canarias,Las Palmas,Noroeste,Agaete,agaete,5683,2025,43,28.1019,-15.7003,villa,true,false
+35002,canarias,Las Palmas,Sureste,Agüimes,aguimes,33800,2025,270,27.9052,-15.4448,villa,true,false
+24002,castilla-leon,León,Vega del Esla,Algadefe,algadefe,312,2025,738,42.2169,-5.5831,aldea,false,false
+24003,castilla-leon,León,Tierra de La Bañeza,Alija del Infantado,alija-del-infantado,554,2025,734,42.1406,-5.8353,pueblo,false,false
+25002,cataluna,Lleida,Noguera,Àger,ager,637,2025,642,41.9998,0.7635,pueblo,false,true
+25003,cataluna,Lleida,Urgell,Agramunt,agramunt,5653,2025,337,41.7865,1.0968,villa,false,false
+27001,galicia,Lugo,Terra Chá,Abadín,abadin,2239,2025,,43.37,-7.47,pueblo,false,true
+27002,galicia,Lugo,A Mariña Occidental,Alfoz,alfoz,1493,2025,,43.54,-7.43,pueblo,false,false
+28001,madrid,Madrid,Sierra Norte,La Acebeda,la-acebeda,70,2025,1272,41.0864,-3.6242,aldea,false,true
+28002,madrid,Madrid,Cuenca del Medio Jarama,Ajalvir,ajalvir,4868,2025,647,40.5344,-3.4811,pueblo,false,false
+30001,murcia,Murcia,Región de Murcia,Abanilla,abanilla,6256,2025,201,38.2072,-1.0414,pueblo,false,false
+30002,murcia,Murcia,Región de Murcia,Abarán,abaran,13228,2025,175,38.2031,-1.4003,villa,false,false
+29002,andalucia,Málaga,Axarquía,Alcaucín,alcaucin,2671,2025,510,36.9012,-4.1134,pueblo,false,true
+29003,andalucia,Málaga,Axarquía,Alfarnate,alfarnate,1034,2025,925,36.9956,-4.2567,pueblo,false,true
+31001,navarra,Navarra,Tierra Estella,Abáigar,abaigar,74,2025,498,42.6458,-2.1417,aldea,false,false
+31002,navarra,Navarra,Tierra Estella,Abárzuza,abarzuza,510,2025,569,42.7183,-2.0217,pueblo,false,true
+32001,galicia,Ourense,Allariz-Maceda,Allariz,allariz,6497,2025,,42.19,-7.8,villa,false,false
+32002,galicia,Ourense,Ourense,Amoeiro,amoeiro,2443,2025,,42.42,-7.95,pueblo,false,false
+34003,castilla-leon,Palencia,Tierra de Campos,Abia de las Torres,abia-de-las-torres,165,2025,840,42.4194,-4.4217,aldea,false,true
+34004,castilla-leon,Palencia,Montaña Palentina,Aguilar de Campoo,aguilar-de-campoo,6916,2025,892,42.7950,-4.2600,villa,false,true
+36001,galicia,Pontevedra,O Condado,Arbo,arbo,2603,2025,,42.12,-8.32,pueblo,false,false
+36002,galicia,Pontevedra,O Salnés,Barro,barro,3674,2025,,42.52,-8.62,pueblo,false,false
+37002,castilla-leon,Salamanca,Ciudad Rodrigo,Agallas,agallas,122,2025,803,40.4617,-6.4217,aldea,false,true
+37004,castilla-leon,Salamanca,La Ramajería,Ahigal de Villarino,ahigal-de-villarino,30,2025,764,41.1583,-6.3833,aldea,false,false
+38001,canarias,Santa Cruz de Tenerife,Sur de Tenerife,Adeje,adeje,50021,2025,280,28.1227,-16.7260,ciudad,true,false
+38002,canarias,Santa Cruz de Tenerife,Norte de La Gomera,Agulo,agulo,1078,2025,260,28.1872,-17.1947,pueblo,true,false
+40002,castilla-leon,Segovia,Tierras de Segovia,Adrada de Pirón,adrada-de-piron,39,2025,1020,41.0536,-4.0550,aldea,false,true
+40003,castilla-leon,Segovia,Tierra de Pinares,Adrados,adrados,113,2025,878,41.3667,-4.1167,aldea,false,true
+41002,andalucia,Sevilla,Sierra Norte,Alanís,alanis,1638,2025,660,38.0365,-5.7154,pueblo,false,true
+41003,andalucia,Sevilla,Aljarafe,Albaida del Aljarafe,albaida-del-aljarafe,3220,2025,162,37.4261,-6.1642,pueblo,false,false
+42003,castilla-leon,Soria,Almazán,Adradas,adradas,65,2025,1053,41.3528,-2.4736,aldea,false,true
+42004,castilla-leon,Soria,Moncayo,Ágreda,agreda,3133,2025,929,41.8547,-1.9186,pueblo,false,true
+43002,cataluna,Tarragona,Baix Penedès,Albinyana,albinyana,2718,2025,198,41.2458,1.4861,pueblo,false,false
+43004,cataluna,Tarragona,Montsià,Alcanar,alcanar,10104,2025,72,40.5433,0.4811,villa,true,false
+44003,aragon,Teruel,Comunidad de Teruel,Aguatón,aguaton,18,2025,1225,40.6715,-1.2344,aldea,false,true
+44004,aragon,Teruel,Bajo Aragón,Aguaviva,aguaviva,562,2025,549,40.8236,-0.1975,aldea,false,false
+45002,castilla-la-mancha,Toledo,La Sagra,Alameda de la Sagra,alameda-de-la-sagra,4350,2025,632,40.0133,-3.7950,pueblo,false,false
+45003,castilla-la-mancha,Toledo,Torrijos,Albarreal de Tajo,albarreal-de-tajo,804,2025,452,39.8967,-4.2133,pueblo,false,false
+46002,comunidad-valenciana,Valencia,Safor,Ador,ador,1755,2025,50,38.9181,-0.2231,pueblo,false,false
+46003,comunidad-valenciana,Valencia,Vall d'Albaida,Atzeneta d'Albaida,atzeneta-dalbaida,1193,2025,450,38.8361,-0.4972,pueblo,false,true
+47002,castilla-leon,Valladolid,Tierra de Pinares,Aguasal,aguasal,18,2025,755,41.2769,-4.6536,aldea,false,false
+47003,castilla-leon,Valladolid,Tierra de Campos,Aguilar de Campos,aguilar-de-campos,258,2025,775,41.9825,-5.1831,aldea,false,false
+49003,castilla-leon,Zamora,Aliste,Alcañices,alcanices,1062,2025,806,41.6986,-6.3475,pueblo,false,true
+49004,castilla-leon,Zamora,Benavente y Los Valles,Alcubilla de Nogales,alcubilla-de-nogales,108,2025,770,42.1278,-5.9211,aldea,false,false
+50005,aragon,Zaragoza,Campo de Cariñena,Aguilón,aguilon,265,2025,683,41.295,-1.0467,aldea,false,true
+50013,aragon,Zaragoza,Ribera Alta del Ebro,Alcalá de Ebro,alcala-de-ebro,244,2025,223,41.814,-1.1941,aldea,false,false
+05001,castilla-leon,Ávila,La Moraña,Adanero,adanero,207,2025,910,40.9458,-4.6069,aldea,false,true
+05002,castilla-leon,Ávila,Valle del Tiétar,La Adrada,la-adrada,2853,2025,624,40.2989,-4.6353,pueblo,false,true
