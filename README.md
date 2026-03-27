@@ -38,7 +38,7 @@ This is a sample for inspection and testing, not a representative ranking or a m
 
 If you reuse the sample dataset, attribute it as:
 
-`Pueblos Españoles — https://pueblosespanoles.es`
+Attribution: [Pueblos Españoles](https://pueblosespanoles.es)
 
 ## Licenses
 
