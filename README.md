@@ -42,5 +42,5 @@ If you reuse the sample dataset, attribute it as:
 
 ## Licenses
 
-- Code and repository files: `MIT` in `LICENSE`
-- Dataset in `data/`: `CC BY 4.0` in `DATA-LICENSE.md`
+- Code/repo files: MIT
+- Dataset in /data: CC BY 4.0
