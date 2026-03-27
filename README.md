@@ -1,6 +1,6 @@
 # Pueblos Españoles Sample Data
 
-Small public sample dataset from [Pueblos Españoles](https://pueblosespanoles.es).
+Small public sample dataset from [pueblosespanoles.es](https://pueblosespanoles.es).
 
 This repository publishes a limited, structured sample of Spanish municipalities for transparency and light reuse without exposing the full project.
 
